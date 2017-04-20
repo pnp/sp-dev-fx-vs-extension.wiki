@@ -1,8 +1,8 @@
 The SharePoint Framework Visual Studio extension adds a project template. This makes the process of starting a new web part project similar to creating projects in the past.
 
-* In Visual Studio, click `File > New > Project`
-* In the New Project dialog, expand the `Office/SharePoint` node
-  * In VS2015, expand the `SharePoint` node and select `SharePoint Framework`
+In Visual Studio, click `File > New > Project`
+In the New Project dialog, expand the `Office/SharePoint` node
+In VS2015, expand the `SharePoint` node and select `SharePoint Framework`
 
 [[/images/VS2015-New-Project-Dialog.png|alt=Visual Studio 2015 New Project dialog]]
 
