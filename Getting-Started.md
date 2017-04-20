@@ -1,19 +1,10 @@
 The SharePoint Framework Visual Studio extension adds a project template. This makes the process of starting a new web part project similar to creating projects in the past.
 
-In Visual Studio, click `File > New > Project`
-In the New Project dialog, expand the `Office/SharePoint` node
-In VS2015, expand the `SharePoint` node and select `SharePoint Framework`
-
-[[/images/VS2015-New-Project-Dialog.png|alt=Visual Studio 2015 New Project dialog]]
-
+* In Visual Studio, click `File > New > Project`
+* In the New Project dialog, expand the `Office/SharePoint` node
+  * In VS2015, expand the `SharePoint` node and select `SharePoint Framework`
   * In VS2017, select `SharePoint Framework`
-
-[[/images/VS2017-New-Project-Dialog.png|alt=Visual Studio 2017 New Project dialog]]
-
 * The extension will display a form to capture the information required of the Yeoman generator
-
-[[/images/SPFx-Vs-Ext-Wizard-Properties.png|alt=Properties tab of project creation form]]
-
 * Complete the form as required and click `Generate`
 
 ## Yeoman is still there
