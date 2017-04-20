@@ -3,20 +3,21 @@ The SharePoint Framework Visual Studio extension adds a project template. This m
 * In Visual Studio, click `File > New > Project`
 * In the New Project dialog, expand the `Office/SharePoint` node
   * In VS2015, expand the `SharePoint` node and select `SharePoint Framework`
-
-![Visual Studio 2015 New Project dialog](/images/VS2015-New-Project-Dialog.png)
+[[/images/VS2015new.png]]
   * In VS2017, select `SharePoint Framework`
+[[/images/VS2017new.png]]
 
-![Visual Studio 2017 New Project dialog](/images/VS2017-New-Project-Dialog.png)
 
 * The extension will display a form to capture the information required of the Yeoman generator
 * Complete the form as required and click `Generate`
+
+[[/images/propertiesForm.png]]
 
 ## Yeoman is still there
 
 It is important to note that the extension does not replace the Yeoman generator. The generator is executed by the extension. In the project folder, the `generate.log` file will contain the console output of the generator. If you wish to see the generator as it runs, tick the box labelled `Show the command window` on the Advanced tab of the form.
 
-![Advanced tab of project creation form](/images/SPFx-Vs-Ext-Wizard-Advanced.png)
+[[/images/advancedForm.png]]
 
 ## Visual Studio Project
 
