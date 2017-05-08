@@ -15,9 +15,8 @@ The SharePoint Framework Visual Studio extension adds a project template. This m
 
 ## Yeoman is still there
 
-It is important to note that the extension does not replace the Yeoman generator. The generator is executed by the extension. In the project folder, the `generate.log` file will contain the console output of the generator. If you wish to see the generator as it runs, tick the box labelled `Show the command window` on the Advanced tab of the form.
+It is important to note that the extension does not replace the Yeoman generator. The generator is executed by the extension. In the project folder, the `generate.log` file will contain the console output of the generator. If you wish to see the generator as it runs, tick the box labelled `Show the command window` on the Properties tab of the form.
 
-[[/images/advancedForm.png]]
 
 ## Visual Studio Project
 
@@ -43,3 +42,5 @@ The Add New Item wizard will display a form for capturing the information necess
 
 # Customizing the `yo @microsoft/sharepoint` command
 The advanced tab of the extension forms provides a `Command String` box in which any additional parameters can be specified. These parameters are passed, as entered, to the command window. No validation is performed -- any errors can be viewed in the `generator.log` file that is created in the project folder.
+
+[[/images/advancedForm.png]]
