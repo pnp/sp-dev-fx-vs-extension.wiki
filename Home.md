@@ -1,3 +1,13 @@
 Welcome to the sp-dev-fx-vs-extension wiki!
 
 This Visual Studio extension for SharePoint Framework web parts provides a form for entering the information required of the Yeoman generator for SharePoint Framework web parts, runs the generator and creates a Visual Studio project file that includes only the files necessary for the web part. The supporting files (node.js and gulp files) still exist on disk, but are not shown in the Solution explorer.
+
+<hr>
+
+## FAQ
+
+### I found a bug in the extension, how to proceed?
+
+Please file a GitHub issue. Don't be shy, sharing your findings is critical for the success of the Extension. We would welcome not just a bug submission but if you have a proposed workaround, please share that as well.
+
+Please have a look on our [Contribution Guidance](https://github.com/SharePoint/sp-dev-fx-vs-extension/blob/master/.github/CONTRIBUTING.md) before submitting your pull requests, so that we can get your contribution processed as fast as possible. Thanks!
