@@ -4,9 +4,9 @@ This Visual Studio extension for SharePoint Framework web parts provides a form 
 
 Check following SharePoint PnP webcast for additional details around the Visual Studio Extension for SharePoint Framework. 
 
-<a href="https://dev.office.com/blogs/introduction-to-visual-studio-extension-for-sharepoint-framework">
-<img src="images/intro-webcast.png" />
-</a>
+[[/images/intro-webcast.png]]
+
+- [SharePoint PnP Webcast – Introduction to Visual Studio Extension for SharePoint Framework](https://dev.office.com/blogs/introduction-to-visual-studio-extension-for-sharepoint-framework)
 
 ## FAQ
 
