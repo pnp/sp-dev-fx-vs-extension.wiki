@@ -15,9 +15,8 @@ The SharePoint Framework Visual Studio extension adds a project template. This m
 
 ## Yeoman is still there
 
-It is important to note that the extension does not replace the Yeoman generator. The generator is executed by the extension. In the project folder, the `generate.log` file will contain the console output of the generator. If you wish to see the generator as it runs, tick the box labelled `Show the command window` on the Advanced tab of the form.
+It is important to note that the extension does not replace the Yeoman generator. The generator is executed by the extension. In the project folder, the `generate.log` file will contain the console output of the generator. If you wish to see the generator as it runs, tick the box labelled `Show the command window` on the Properties tab of the form.
 
-[[/images/advancedForm.png]]
 
 ## Visual Studio Project
 
@@ -31,6 +30,17 @@ Pressing F5 (or otherwise invoking the Run function) is supported. Visual Studio
 
 [[/images/F5-gulp.png|alt=Gulp process window]]
 
+# Enable Debugging
+
+Depending upon your machine configuration, it may be necessary to change the version of Node.js used by Visual Studio so the Gulp tasks created by the Yeoman Generator run properly when pressing F5 or using the Task Runner Explorer. Follow these steps to ensure the correct version is in use:
+
+1. Select Tools > Options from the menu bar.
+2. Scroll down and expand the "Projects and Solutions" section. 
+3. Select the "Web Package Management" node.
+4. Find the local installation of Node.js that was installed when configuring the machine for use with the SharePoint Framework (or other Node projects outside of Visual Studio) in the list. The path should look something like "C:\Program Files\nodejs". The entry in ".\node_modules\.bin" is the version installed by Visual Studio and will not work correctly with SPFx.
+5. Using the arrow keys in the upper right corner of the Options dialog, move the selected Node.js entry up to the top of the list.
+6. Click 'OK' and close the dialog. Visual Studio will now use the proper version of Node during debug/run operations.
+
 # Adding webparts to an existing project
 
 Like most Visual Studio projects, an item can be added to an existing project. The Add Item dialog contains an entry titled `SPFx Web Part`.
@@ -43,3 +53,5 @@ The Add New Item wizard will display a form for capturing the information necess
 
 # Customizing the `yo @microsoft/sharepoint` command
 The advanced tab of the extension forms provides a `Command String` box in which any additional parameters can be specified. These parameters are passed, as entered, to the command window. No validation is performed -- any errors can be viewed in the `generator.log` file that is created in the project folder.
+
+[[/images/advancedForm.png]]
