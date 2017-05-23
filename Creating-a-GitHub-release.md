@@ -1,0 +1,1 @@
+The process for creating a GitHub release is automated via AppVeyor.
