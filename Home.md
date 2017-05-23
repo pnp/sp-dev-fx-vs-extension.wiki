@@ -2,13 +2,20 @@
 
 This Visual Studio extension for SharePoint Framework web parts provides a form for entering the information required of the Yeoman generator for SharePoint Framework web parts, runs the generator and creates a Visual Studio project file that includes only the files necessary for the web part. The supporting files (node.js and gulp files) still exist on disk, but are not shown in the Solution explorer.
 
-Check following SharePoint PnP webcast for additional details around the Visual Studio Extension for SharePoint Framework. 
+Check following SharePoint PnP webcast for additional details around the Visual Studio Extension for SharePoint Framework.
 
 [[/images/intro-webcast.png]]
 
 - [SharePoint PnP Webcast – Introduction to Visual Studio Extension for SharePoint Framework](https://dev.office.com/blogs/introduction-to-visual-studio-extension-for-sharepoint-framework)
 
 ## FAQ
+
+### VS2015 is not responding and the generator has run for a long time. Is it broken?
+
+The generator attempts to update files that require administrative privileges. The Node.js command prompt runs as administrator, so the generator runs normally. However, Visual Studio 2015 does not elevate privilege when running the generator.
+
+Start Visual Studio 2015 as administrator to resolve this issue.
+
 
 ### I found a bug in the extension, how to proceed?
 
