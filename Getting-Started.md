@@ -1,4 +1,4 @@
-The SharePoint Framework Visual Studio extension adds a project template. This makes the process of starting a new web part project similar to creating projects in the past.
+The SharePoint Framework Visual Studio extension adds new "SPFx" project and item types types to the available options in  Visual Studio 2015 & 2017. This makes the process of starting a new web part project similar to creating projects in the past. Please note that only WebPart projects are supported at this time (support for Extension projects and items will be added in the future).
 
 * In Visual Studio, click `File > New > Project`
 * In the New Project dialog, expand the `Office/SharePoint` node
