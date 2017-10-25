@@ -8,4 +8,4 @@ This article has the high level steps to get started, if you'd like to contribut
     * Command line arguments: Should be set as `/rootsuffix Exp`
 
 
-![Visual Studio Project Debugging Settings](/images/vs-development-settings.png)
+![Visual Studio Project Debugging Settings](./images/vs-development-settings.png)
