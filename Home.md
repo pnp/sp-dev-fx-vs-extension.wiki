@@ -18,7 +18,7 @@ Start Visual Studio 2015 as administrator to resolve this issue.
 
 ### How do I resolve the error "[sass] Error: Missing binding"?
 
-This is caused by a version mis-match. Ensure that Visual Studio is configured to use the PATH environment to resolve the node folder. Details are on the [Node tools in Visual Studio 2017](Node-tools-in-Visual-Studio-2017.md) page.
+This is caused by a version mis-match. Ensure that Visual Studio is configured to use the PATH environment to resolve the node folder. Details are on the [Node tools in Visual Studio 2017](Node-tools-in-Visual-Studio-2017) page.
 
 ### I found a bug in the extension, how to proceed?
 

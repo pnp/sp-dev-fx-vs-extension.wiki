@@ -8,4 +8,4 @@ Configure Visual Studio to use the NodeJS version you installed instead of the v
 - Select the entry **$(PATH)**.
 - Click the up arrow to make this entry first in the list.
 
-![](/images/ExternalWebTools.jpg)
+![](./images/ExternalWebTools.jpg)
