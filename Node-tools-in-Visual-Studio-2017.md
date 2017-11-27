@@ -1,0 +1,1 @@
+VS2017 installs a newer version of Node than is supported by SPFx.
